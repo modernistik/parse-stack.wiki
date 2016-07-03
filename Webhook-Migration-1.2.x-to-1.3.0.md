@@ -1,4 +1,4 @@
-## Migrating from Parse Webhooks 1.2.x to 1.3.0 and later.
+## Migrating from Parse Webhooks 1.2.x to 1.3.0.
 
 As the Changes.md and Readme.md detail, we have changed the error handling system and payload processing in the `Parse::Webhooks` class. Here is a short migration guide to what has changed and how you should update your code for the new version.
 
